@@ -5,7 +5,7 @@ Landing page for **EasyAz.vn** — digital solutions provider:
 - 📹 **Smart surveillance cameras** (Camera giám sát thông minh)
 - ⏱️ **Timesheet** — automated time & attendance (chấm công tự động)
 
-A dependency-free static site (HTML + CSS + vanilla JS) with a futuristic, light-blue tech look. Built to be hosted on **GitHub Pages** with the custom domain `easyaz.vn`.
+A dependency-free static site (HTML + CSS + vanilla JS) with a clean, light-blue professional look. It presents the company and links to the live Smart Camera product at https://smart-camera.easyaz.vn. Built to be hosted on **GitHub Pages** with the custom domain `easyaz.vn`.
 
 ## Files
 
@@ -13,7 +13,7 @@ A dependency-free static site (HTML + CSS + vanilla JS) with a futuristic, light
 | --- | --- |
 | `index.html` | Page markup and content |
 | `styles.css` | Styling, layout, animations |
-| `script.js` | Nav toggle, scroll reveal, footer year |
+| `script.js` | Nav toggle, copy button, scroll reveal, footer year |
 | `CNAME` | Custom domain for GitHub Pages (`easyaz.vn`) |
 | `.nojekyll` | Tells GitHub Pages to skip Jekyll processing |
 
